@@ -1,0 +1,12 @@
+# Python dependencies for Central Bank of Jordan Telegram Bot
+# Telegram Bot API client (async, v20+)
+python-telegram-bot==20.7
+
+# Anthropic Claude AI SDK
+anthropic==0.41.0
+
+# HTTP requests for VirusTotal API
+requests==2.31.0
+
+# Environment variable management
+python-dotenv==1.0.0
